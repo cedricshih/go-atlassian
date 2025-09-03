@@ -1,9 +1,10 @@
-module github.com/ctreminiom/go-atlassian/v2
+module github.com/cedricshih/go-atlassian/v2
 
 go 1.21
 
 require (
 	dario.cat/mergo v1.0.2
+	github.com/ctreminiom/go-atlassian/v2 v2.8.0
 	github.com/google/go-querystring v1.1.0
 	github.com/google/uuid v1.6.0
 	github.com/stretchr/testify v1.11.1
